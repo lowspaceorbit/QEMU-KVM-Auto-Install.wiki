@@ -1,1 +1,1 @@
-Open a terminal and CD to were the .SH file is at. then enter **`sudo ./Install-Arch.sh`** then reboot and your all good to Go! 😁
+Open a terminal and CD to were the .[sh File ](https://github.com/The-Gaming-Empire/QEMU-KVM-Auto-Install/blob/Arch/Install-Arch.sh)is at. then enter **`sudo ./Install-Arch.sh`** then reboot and your all good to Go! 😁
