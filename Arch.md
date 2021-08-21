@@ -1,1 +1,1 @@
-Open a terminal and CD to were the .SH file is at. then enter **`sudo ./Install-Arch.sh`** then reboot and your all good to Good! 😁
+Open a terminal and CD to were the .SH file is at. then enter **`sudo ./Install-Arch.sh`** then reboot and your all good to Go! 😁
